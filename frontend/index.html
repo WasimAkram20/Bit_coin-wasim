@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitcoin Angular Reflection</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Crypto Angular Reflection</h1>
+            <p class="subtitle">Enhanced Bitcoin Market Trend Predictions using Gramian Angular Fields</p>
+        </header>
+
+        <div class="dashboard-grid">
+            <div class="card" id="chart-card">
+                <h2>Market Price History</h2>
+                <div id="price-chart"></div>
+            </div>
+            
+            <div class="card" id="prediction-card">
+                <h2>Trend Prediction</h2>
+                <div id="prediction-display">
+                    <span class="loader">Loading...</span>
+                </div>
+            </div>
+
+            <div class="card" id="gaf-card">
+                <h2>Angular Reflection (GAF Heatmap)</h2>
+                <p class="subtitle" style="font-size: 0.8rem; margin-bottom: 10px;">Visual representation of temporal correlations using Polar Coordinates</p>
+                <div id="gaf-heatmap"></div>
+            </div>
+
+            <div class="card" id="info-card">
+                <h2>Model Info</h2>
+                <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                    This model transforms time-series data into an image using the Gramian Angular Field (GAF) method. 
+                    The spatial structures in the image are analyzed to predict future trends.
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
